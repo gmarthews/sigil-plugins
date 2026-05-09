@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin>
+<name>CategorizeSections</name>
+<type>edit</type>
+<author>Greg</author>
+<description>Scan all XHTML sections, guess include/exclude categories</description>
+<engine>python3.4</engine>
+<version>1.0</version>
+<autostart>true</autostart>
+<autoclose>false</autoclose>
+<oslist>unx,win,osx</oslist>
+</plugin>
